@@ -1,3 +1,6 @@
-# WebBrewLab
-Proyecto acerca de la creacion de una pagina web para una organizacion de la Etsi-Sevilla denominada "BrewLabUS", si estan interesados en ayudar a la hora de mejorar el codigo estoy abierto a ello con mucho entusiasmo, ya que soy un estudiante haciendo un proyecto muy grande solo y un poco de ayuda nunca viene nada
-mal :D
+Este apartado es para realizar posibles modificaciones sobre el codigo original dado en la rama "main"
+
+Se pide, que con cada modificación realizada sobre el propio codigo, dar comentarios explicando acerca de los cambios llevados a cabo
+para que asi sea mas sencillo de entender
+
+Muchas gracias por la compresion y un saludo compañeros :D
