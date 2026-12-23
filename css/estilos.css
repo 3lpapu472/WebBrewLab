@@ -1,1 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+body { /* Esto es el formato generico del cuerpo de la pagina web en general */
+  font-family: "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  background: #edeef0;
+  color: #0c021b;
+}
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+header { /*Rollo de la cabecera de la web*/
+  background: linear-gradient(120deg, #fff, #fff);
+  color: #1d3261;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+nav { /* Esto es el rollo de la barra de navegacion de arriba del todo*/
+  background: #0f172a;
+  padding: 12px 24px;
+}
+nav ul {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+nav a { /* Esto es el rollo de los enlaces(palabras) de la barra de navegacion */
+  color: #cbd5f5; /* Color de los enlaces */
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+}
+nav a:hover, nav a:focus {
+  background: #1d4ed8;
+  color: #fff;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+section {
+  background: #bed8ce;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+section h2 {
+  margin-top: 0;
+  color: #224381;
+}
+
+footer { /* Esto es las letrijas de abajo del todo */
+  padding: 48px 20px 28px;
+  background: #101112;
+  color: #8b93a1;
+  font-size: 0.9rem;
+}
+.footer-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;            /* En móvil, la mascota baja debajo del texto */
+  gap: 24px;
+}
+.footer-marca {
+  margin: 0;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #fff;
+}
+.footer-lema {
+  margin: 6px 0 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;     /* Letras separadas, como en la web de referencia */
+  text-transform: uppercase;
+  color: #8b93a1;
+}
+
+/*Aqui iran los estilos chiquininos de las redes sociales */
+.redesSociales {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;               /* Espacio entre un icono y el siguiente */
+  margin: 28px 0 18px;
+}
+.redesSociales a {
+  display: inline-flex;
+  color: #31343a;             /* El icono usa este color (currentColor) */
+  transition: color 0.2s, transform 0.2s;
+}
+.redesSociales a:hover,
+.redesSociales a:focus-visible {
+  color: #fff;
+  transform: translateY(-2px);
+}
+.redesSociales svg {
+  width: 24px;                /* Cambia este valor para hacerlos más grandes o más pequeños */
+  height: 24px;
+}
+
+.footer-email {
+  color: #8b93a1;
+  text-decoration: none;
+  font-size: 1.05rem;
+  transition: color 0.2s;
+}
+.footer-email:hover,
+.footer-email:focus-visible {
+  color: #fff;
+}
+.fin {
+  display: flex;
+  align-items: center;            /* Los alinea verticalmente en la misma línea */
+  gap: 1.5rem;                    /* Espacio mínimo de seguridad entre ambos si la pantalla se estrecha */
+}
+
+.img-derecha {
+  width: 80px;                   /* Ajusta al tamaño que necesites */
+  height: auto;
+  flex-shrink: 0;                 /* Evita que la imagen se aplaste si el texto es largo */
+}
